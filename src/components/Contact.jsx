@@ -31,12 +31,12 @@ export default function Contact() {
             <span className="contact-cta">Tonton kami →</span>
           </a>
 
-          <a href="https://wa.me/6289601056499" target="_blank" rel="noopener noreferrer" className="contact-card whatsapp" id="link-whatsapp">
+          <a href="https://wa.me/6289601057757" target="_blank" rel="noopener noreferrer" className="contact-card whatsapp" id="link-whatsapp">
             <div className="contact-icon">
               <img src={whatsappLogo} alt="WhatsApp" />
             </div>
             <h4>WhatsApp</h4>
-            <p>+62 896-0105-6499</p>
+            <p>+62 896-0105-7757</p>
             <span className="contact-cta">Order sekarang →</span>
           </a>
         </div>

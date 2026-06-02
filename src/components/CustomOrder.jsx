@@ -31,7 +31,7 @@ export default function CustomOrder() {
       `Charm: ${charms.join(', ') || 'None'}\n` +
       `Catatan: ${notes || '-'}\n\nDitunggu ya kak! `
     )
-    window.open(`https://wa.me/6289601056499?text=${msg}`, '_blank')
+    window.open(`https://wa.me/6289601057757?text=${msg}`, '_blank')
   }
 
   return (
@@ -52,12 +52,12 @@ export default function CustomOrder() {
 
             <div className="form-group">
               <label>Nama Anda 💕</label>
-              <input value={name} onChange={e => setName(e.target.value)} placeholder="contoh. Michael" required />
+              <input value={name} onChange={e => setName(e.target.value)} placeholder="contoh. Carrisa" required />
             </div>
 
             <div className="form-group">
               <label>Nama di Manik-manik (max 8 karakter) ✨</label>
-              <input value={beadName} onChange={e => setBeadName(e.target.value)} maxLength={8} placeholder="contoh. MICHAEL" />
+              <input value={beadName} onChange={e => setBeadName(e.target.value)} maxLength={8} placeholder="contoh. CARRISA" />
             </div>
 
             <div className="form-group">
@@ -98,7 +98,7 @@ export default function CustomOrder() {
 
             <div className="form-group">
               <label>Nomor WhatsApp 📱</label>
-              <input type="tel" value={wa} onChange={e => setWa(e.target.value)} placeholder="contoh. 089601056499" required />
+              <input type="tel" value={wa} onChange={e => setWa(e.target.value)} placeholder="contoh. 089601057757" required />
             </div>
 
             <button type="submit" className="btn btn-primary full-w">
